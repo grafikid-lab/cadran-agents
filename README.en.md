@@ -8,7 +8,9 @@
 
 A native macOS panel on the edge of your screen (left, right, or a bar under the menu bar) that shows at a glance which sessions are waiting for you, and how much of your coding agent plans you have used: Codex (ChatGPT), Claude Code, Antigravity, Copilot, Cursor and Mistral Vibe.
 
-<img src="docs/panel-top.png" width="824" alt="The panel as a bar under the menu bar, with the Claude Code bubble open">
+[![Excerpts from the Cadran Agents overview film](docs/promo.gif)](docs/video/promo.mp4)
+
+**[Watch the overview film](docs/video/promo.mp4)** (44 s, with sound, on-screen text in French). Where your plans stand, which session is waiting for you, where your tokens go: it all sits on the edge of your screen, and you keep the agents you already have.
 
 - One ring per service, with a tick for the time elapsed. Hover for the 5 h and weekly windows, their reset, the cost of the week as an API equivalent, and the day the week will run out if you keep the same pace.
 - A sessions ring counts the sessions waiting for you. Click one to open it where it runs: Claude app, Codex, PhpStorm Air, herdr, Terminal, iTerm2, WezTerm, Ghostty, VS Code and more.
@@ -16,9 +18,42 @@ A native macOS panel on the edge of your screen (left, right, or a bar under the
 - When a plan runs out, the bubble names the service on show with the most room left. Right-click the panel for quick actions. A hidden panel comes back from the menu bar icon, or the next time the app opens.
 - Everything is read on your Mac or through the official CLIs. The app reads no token.
 
+## Films
+
+One topic each, about half a minute, with sound. On-screen text is in French.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="docs/video/sessions.mp4"><img src="docs/video/sessions.jpg" alt="Watch the Sessions film, 30 seconds"></a>
+
+**[Sessions](docs/video/sessions.mp4)** (30 s)
+
+One agent is done, another is waiting for you: you see it, and one click opens the right session.
+
+</td>
+<td width="33%" valign="top">
+<a href="docs/video/quotas.mp4"><img src="docs/video/quotas.jpg" alt="Watch the Quotas film, 26 seconds"></a>
+
+**[Quotas](docs/video/quotas.mp4)** (26 s)
+
+Before the white tick, you have room; past it, you are going too fast. And when a plan runs out, the app tells you which one is still free.
+
+</td>
+<td width="33%" valign="top">
+<a href="docs/video/activite.mp4"><img src="docs/video/activite.jpg" alt="Watch the Activity film, 31 seconds"></a>
+
+**[Activity](docs/video/activite.mp4)** (31 s)
+
+Where your tokens go, by service, project and model. Then what you have left, the freest agent first.
+
+</td>
+</tr>
+</table>
+
 ## Screenshots
 
-The app is in English or French, following macOS; these screenshots are in French. The figures and sessions shown are examples.
+The app is in English or French, following macOS; these screenshots are in French. The figures and sessions shown, here and in the films, are examples.
 
 <table>
 <tr>
@@ -49,6 +84,8 @@ The current 5 hours, the whole week, and the white tick of time going by: before
 <img src="docs/activity.png" width="410" alt="Activity dashboard, usage view: cost by day, service, project and model">
 <img src="docs/activity-quotas.png" width="410" alt="Activity dashboard, quota view: each service's week against the time elapsed">
 </p>
+
+<img src="docs/panel-top.png" width="824" alt="The panel as a bar under the menu bar, with the Claude Code bubble open">
 
 ## Install
 
