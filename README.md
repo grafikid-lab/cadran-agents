@@ -49,8 +49,6 @@ Où passent tes tokens, par service, par projet et par modèle. Puis ce qu'il te
 </tr>
 </table>
 
-Musique des films : [« Nonstop »](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600042) de Kevin MacLeod (incompetech.com), sous licence [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Montée à la durée de chaque film, jouée 1,6 % plus vite, bruitages ajoutés. La licence de l'app ne s'applique pas à cette musique.
-
 ## En images
 
 Ici comme dans les films, les chiffres et les sessions montrés sont des exemples.

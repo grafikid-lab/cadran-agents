@@ -51,8 +51,6 @@ Where your tokens go, by service, project and model. Then what you have left, th
 </tr>
 </table>
 
-Music in the films: ["Nonstop"](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600042) by Kevin MacLeod (incompetech.com), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Edited to length for each film, played 1.6% faster, sound effects added. The app license does not apply to this music.
-
 ## Screenshots
 
 The app is in English or French, following macOS; these screenshots are in French. The figures and sessions shown, here and in the films, are examples.
