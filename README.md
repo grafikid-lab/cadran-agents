@@ -6,9 +6,9 @@
 
 Panneau natif macOS, collé au bord de l'écran (gauche, droite, ou en barre sous la barre des menus), qui montre d'un coup d'œil les sessions qui t'attendent et la consommation de tes forfaits d'agents de code : Codex (ChatGPT), Claude Code, Antigravity, Copilot, Cursor et Mistral Vibe.
 
-[![Le film de présentation de Cadran Agents, en extraits](docs/promo.gif)](docs/video/promo.mp4)
+[![Le film de présentation de Cadran Agents, en extraits](docs/promo.gif)](https://grafikid-lab.github.io/cadran-agents/?lang=fr#promo)
 
-**[Voir le film de présentation](docs/video/promo.mp4)** (44 s, avec le son). Où en sont tes forfaits, quelle session t'attend, où passent tes tokens : tout tient au bord de l'écran, et tu gardes les agents que tu as déjà.
+**[Voir le film de présentation](https://grafikid-lab.github.io/cadran-agents/?lang=fr#promo)** (44 s, avec le son). Où en sont tes forfaits, quelle session t'attend, où passent tes tokens : tout tient au bord de l'écran, et tu gardes les agents que tu as déjà.
 
 - **Sessions** : un anneau compte celles qui t'attendent, arrêtées sur une question ou finies. Un clic dans la liste ouvre la session dans son logiciel.
 - **Quotas** : un anneau par service, aux couleurs de la marque, avec un trait pour le temps écoulé. Au survol : fenêtres de 5 h et de la semaine, remise à zéro, coût de la semaine en équivalent API, et le jour où la semaine sera épuisée si ton rythme continue.
@@ -23,31 +23,33 @@ Un sujet par film, une demi-minute chacun, avec le son.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="docs/video/sessions.mp4"><img src="docs/video/sessions.jpg" alt="Voir le film Sessions, 30 secondes"></a>
+<a href="https://grafikid-lab.github.io/cadran-agents/?lang=fr#sessions"><img src="docs/video/sessions.jpg" alt="Voir le film Sessions, 30 secondes"></a>
 
-**[Sessions](docs/video/sessions.mp4)** (30 s)
+**[Sessions](https://grafikid-lab.github.io/cadran-agents/?lang=fr#sessions)** (30 s)
 
 Un agent a fini, un autre t'attend : tu le vois, et un clic ouvre la bonne session.
 
 </td>
 <td width="33%" valign="top">
-<a href="docs/video/quotas.mp4"><img src="docs/video/quotas.jpg" alt="Voir le film Quotas, 26 secondes"></a>
+<a href="https://grafikid-lab.github.io/cadran-agents/?lang=fr#quotas"><img src="docs/video/quotas.jpg" alt="Voir le film Quotas, 26 secondes"></a>
 
-**[Quotas](docs/video/quotas.mp4)** (26 s)
+**[Quotas](https://grafikid-lab.github.io/cadran-agents/?lang=fr#quotas)** (26 s)
 
 Avant le trait blanc, tu as de la marge ; après, tu vas trop vite. Et quand un forfait est épuisé, l'app te dit lequel est encore libre.
 
 </td>
 <td width="33%" valign="top">
-<a href="docs/video/activite.mp4"><img src="docs/video/activite.jpg" alt="Voir le film Activité, 31 secondes"></a>
+<a href="https://grafikid-lab.github.io/cadran-agents/?lang=fr#activite"><img src="docs/video/activite.jpg" alt="Voir le film Activité, 31 secondes"></a>
 
-**[Activité](docs/video/activite.mp4)** (31 s)
+**[Activité](https://grafikid-lab.github.io/cadran-agents/?lang=fr#activite)** (31 s)
 
 Où passent tes tokens, par service, par projet et par modèle. Puis ce qu'il te reste, le plus libre en premier.
 
 </td>
 </tr>
 </table>
+
+Musique des films : [« Nonstop »](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600042) de Kevin MacLeod (incompetech.com), sous licence [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Montée à la durée de chaque film, jouée 1,6 % plus vite, bruitages ajoutés. La licence de l'app ne s'applique pas à cette musique.
 
 ## En images
 

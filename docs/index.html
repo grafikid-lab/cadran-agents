@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadran Agents, les films</title>
+<meta name="description" content="Quatre films courts pour voir Cadran Agents en marche.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--fond:#f1f2f2;--texte:#101314;--gris:#5f666a;--trait:#d9dcdd;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--fond);color:var(--texte);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.page{width:min(100% - 40px,1120px,(100vh - 390px)*16/9);min-width:min(100% - 40px,560px);margin:0 auto;padding:22px 0 32px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+a{color:inherit;text-decoration:none}
+.nom{display:flex;align-items:center;gap:10px;font-weight:600}
+.nom img{width:30px;height:30px}
+.depot{color:var(--gris)}
+.depot:hover{color:var(--texte);text-decoration:underline;text-underline-offset:3px}
+.ecran{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#090a0a;box-shadow:0 0 0 1px rgba(16,19,20,.08),0 18px 40px -18px rgba(16,19,20,.28)}
+video{display:block;width:100%;height:100%}
+.lire{position:absolute;left:24px;bottom:24px;display:flex;align-items:center;gap:12px;padding:14px 22px 14px 20px;border:0;border-radius:99px;background:#fff;color:#000;font-family:inherit;font-size:18px;line-height:1;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.24);cursor:pointer}
+.lire:hover{background:#e9ebeb}
+.lire[hidden]{display:none}
+.lire svg{width:16px;height:18px}
+h1{margin:20px 0 2px;font-size:24px;line-height:1.2;letter-spacing:-.01em;font-weight:650}
+.resume{margin:0;color:var(--gris);max-width:68ch}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+nav img{display:block;width:100%;aspect-ratio:16/9;border-radius:8px;box-shadow:0 0 0 1px var(--trait)}
+nav a:hover img{box-shadow:0 0 0 1px #9aa0a3}
+nav a[aria-current] img{box-shadow:0 0 0 2px var(--fond),0 0 0 4px var(--texte)}
+nav span{display:flex;justify-content:space-between;margin-top:9px;font-size:14px;font-weight:600}
+nav small{font-size:14px;font-weight:400;color:var(--gris);font-variant-numeric:tabular-nums}
+footer{margin-top:24px;color:var(--gris);font-size:13px}
+footer a{text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--texte)}
+:focus-visible{outline:3px solid #2f6fed;outline-offset:3px;border-radius:8px}
+@media(max-width:640px){nav{grid-template-columns:1fr 1fr}.lire{left:14px;bottom:14px;padding:11px 17px;font-size:16px}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<a class="nom" href="https://github.com/grafikid-lab/cadran-agents"><img src="icon.png" alt="">Cadran Agents</a>
+<a class="depot" id="depot" href="https://github.com/grafikid-lab/cadran-agents">Télécharger sur GitHub</a>
+</header>
+<main>
+<div class="ecran">
+<video id="film" src="video/promo.mp4" poster="video/affiche-promo.jpg" controls playsinline preload="metadata"></video>
+<button class="lire" id="lire" type="button" hidden><svg viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1v16l14-8z"/></svg><span id="duree"></span></button>
+</div>
+<h1 id="titre">Présentation</h1>
+<p class="resume" id="resume">Où en sont tes forfaits, quelle session t'attend, où passent tes tokens.</p>
+<nav id="films" aria-label="Films"></nav>
+</main>
+<footer id="credit">Musique : <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600042">« Nonstop »</a> de Kevin MacLeod (incompetech.com), sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">Creative Commons Attribution 4.0</a>. Montée à la durée de chaque film, jouée 1,6 % plus vite, bruitages ajoutés.</footer>
+</div>
+<script>
+const FILMS={
+  promo:{s:44,fr:['Présentation',"Où en sont tes forfaits, quelle session t'attend, où passent tes tokens."],en:['Overview','Where your plans stand, which session is waiting for you, where your tokens go.']},
+  sessions:{s:30,fr:['Sessions',"Un agent a fini, un autre t'attend : tu le vois, et un clic ouvre la bonne session."],en:['Sessions','One agent is done, another is waiting for you: you see it, and one click opens the right session.']},
+  quotas:{s:26,fr:['Quotas',"Avant le trait blanc, tu as de la marge ; après, tu vas trop vite."],en:['Quotas','Before the white tick, you have room; past it, you are going too fast.']},
+  activite:{s:31,fr:['Activité',"Où passent tes tokens, puis ce qu'il te reste, le plus libre en premier."],en:['Activity','Where your tokens go, then what you have left, the freest agent first.']}
+};
+const TEXTES={
+  fr:{depot:'Télécharger sur GitHub',lire:'Lire le film',page:'Cadran Agents, les films',note:''},
+  en:{depot:'Download on GitHub',lire:'Play the film',page:'Cadran Agents, the films',note:' On-screen text in French.',credit:'Music: <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600042">"Nonstop"</a> by Kevin MacLeod (incompetech.com), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. Edited to length for each film, played 1.6% faster, sound effects added.'}
+};
+const demande=new URLSearchParams(location.search).get('lang');
+const L=TEXTES[demande]?demande:/^fr/i.test(navigator.language)?'fr':'en',T=TEXTES[L];
+const $=id=>document.getElementById(id),film=$('film'),lire=$('lire');
+document.documentElement.lang=L;
+$('depot').textContent=T.depot;
+if(T.credit)$('credit').innerHTML=T.credit;
+$('films').innerHTML=Object.entries(FILMS).map(([k,f])=>`<a href="#${k}"><img src="video/affiche-${k}.jpg" alt=""><span>${f[L][0]}<small>${f.s} s</small></span></a>`).join('');
+function montre(jouer){
+  const k=FILMS[location.hash.slice(1)]?location.hash.slice(1):'promo',f=FILMS[k];
+  if(!film.src.endsWith(`/${k}.mp4`)){film.poster=`video/affiche-${k}.jpg`;film.src=`video/${k}.mp4`}
+  $('titre').textContent=f[L][0];$('resume').textContent=f[L][1]+T.note;
+  $('duree').textContent=`${f.s} s`;lire.setAttribute('aria-label',`${T.lire}, ${f.s} s`);
+  if(film.paused){lire.hidden=false;film.controls=false}
+  document.title=`${f[L][0]} · ${T.page}`;
+  document.querySelectorAll('nav a').forEach(a=>a.hash===`#${k}`?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+  if(jouer)film.play().catch(()=>{});
+}
+film.addEventListener('play',()=>{lire.hidden=true;film.controls=true});
+film.addEventListener('click',()=>{if(!film.controls)film.play()});
+lire.addEventListener('click',()=>{film.play();film.focus()});
+$('films').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();film.play()}});
+addEventListener('hashchange',()=>montre(true));
+montre(false);
+</script>
+</body>
+</html>

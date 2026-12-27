@@ -8,9 +8,9 @@
 
 A native macOS panel on the edge of your screen (left, right, or a bar under the menu bar) that shows at a glance which sessions are waiting for you, and how much of your coding agent plans you have used: Codex (ChatGPT), Claude Code, Antigravity, Copilot, Cursor and Mistral Vibe.
 
-[![Excerpts from the Cadran Agents overview film](docs/promo.gif)](docs/video/promo.mp4)
+[![Excerpts from the Cadran Agents overview film](docs/promo.gif)](https://grafikid-lab.github.io/cadran-agents/?lang=en#promo)
 
-**[Watch the overview film](docs/video/promo.mp4)** (44 s, with sound, on-screen text in French). Where your plans stand, which session is waiting for you, where your tokens go: it all sits on the edge of your screen, and you keep the agents you already have.
+**[Watch the overview film](https://grafikid-lab.github.io/cadran-agents/?lang=en#promo)** (44 s, with sound, on-screen text in French). Where your plans stand, which session is waiting for you, where your tokens go: it all sits on the edge of your screen, and you keep the agents you already have.
 
 - One ring per service, with a tick for the time elapsed. Hover for the 5 h and weekly windows, their reset, the cost of the week as an API equivalent, and the day the week will run out if you keep the same pace.
 - A sessions ring counts the sessions waiting for you. Click one to open it where it runs: Claude app, Codex, PhpStorm Air, herdr, Terminal, iTerm2, WezTerm, Ghostty, VS Code and more.
@@ -25,31 +25,33 @@ One topic each, about half a minute, with sound. On-screen text is in French.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="docs/video/sessions.mp4"><img src="docs/video/sessions.jpg" alt="Watch the Sessions film, 30 seconds"></a>
+<a href="https://grafikid-lab.github.io/cadran-agents/?lang=en#sessions"><img src="docs/video/sessions.jpg" alt="Watch the Sessions film, 30 seconds"></a>
 
-**[Sessions](docs/video/sessions.mp4)** (30 s)
+**[Sessions](https://grafikid-lab.github.io/cadran-agents/?lang=en#sessions)** (30 s)
 
 One agent is done, another is waiting for you: you see it, and one click opens the right session.
 
 </td>
 <td width="33%" valign="top">
-<a href="docs/video/quotas.mp4"><img src="docs/video/quotas.jpg" alt="Watch the Quotas film, 26 seconds"></a>
+<a href="https://grafikid-lab.github.io/cadran-agents/?lang=en#quotas"><img src="docs/video/quotas.jpg" alt="Watch the Quotas film, 26 seconds"></a>
 
-**[Quotas](docs/video/quotas.mp4)** (26 s)
+**[Quotas](https://grafikid-lab.github.io/cadran-agents/?lang=en#quotas)** (26 s)
 
 Before the white tick, you have room; past it, you are going too fast. And when a plan runs out, the app tells you which one is still free.
 
 </td>
 <td width="33%" valign="top">
-<a href="docs/video/activite.mp4"><img src="docs/video/activite.jpg" alt="Watch the Activity film, 31 seconds"></a>
+<a href="https://grafikid-lab.github.io/cadran-agents/?lang=en#activite"><img src="docs/video/activite.jpg" alt="Watch the Activity film, 31 seconds"></a>
 
-**[Activity](docs/video/activite.mp4)** (31 s)
+**[Activity](https://grafikid-lab.github.io/cadran-agents/?lang=en#activite)** (31 s)
 
 Where your tokens go, by service, project and model. Then what you have left, the freest agent first.
 
 </td>
 </tr>
 </table>
+
+Music in the films: ["Nonstop"](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600042) by Kevin MacLeod (incompetech.com), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Edited to length for each film, played 1.6% faster, sound effects added. The app license does not apply to this music.
 
 ## Screenshots
 
